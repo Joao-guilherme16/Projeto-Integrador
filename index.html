@@ -5,25 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vozes Plurais</title>
     <link rel="icon" href="img/icons8-diversidade-32.png" type="image/x-icon" />
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <!-- ===== CABEÇALHO ===== -->
     <header>
-        <div class="logo">
-            <img src="img/logo.png" alt="">
-        </div>
+      <div class="logo">
+        <img src="img/logo.png" alt="" />
+      </div>
       <div class="título">
         <h1>Vozes Plurais</h1>
         <p>Ciência, tecnologia, diversidade e sociedade em um só lugar.</p>
       </div>
 
-      <input
-        type="text"
-        name="barraPesquisa"
-        id="barraPesquisa"
-        placeholder="Buscar notícias..."
-      />
+      <div class="campoPesquisa">
+        <input
+          type="text"
+          name="barraPesquisa"
+          id="barraPesquisa"
+          placeholder="Buscar notícias..."
+          autocomplete="off"
+        />
+        <div class="resultadosBusca" id="resultadosBusca"></div>
+      </div>
 
       <!-- ===== Botão idioma ===== -->
       <div class="seletorIdioma">
@@ -48,66 +52,75 @@
     <!--  ===== CONTEÚDO ===== -->
     <main>
       <!-- ===== Seção Início ===== -->
-       <div class="inicio-com-sidebar">
-      <section id="inicio">
-        <div class="container-inicio-imagem1">
-          <img src="img/inicio/satelite.webp" alt="Visão da terra do espaço" />
+      <div class="inicio-com-sidebar">
+        <section id="inicio">
+          <div class="container-inicio-imagem1">
+            <img
+              src="img/inicio/satelite.webp"
+              alt="Visão da terra do espaço"
+            />
 
-          <div class="texto-sobreposto">
-            <h3>
-              Novo telescópio brasileiro pode revolucionar o estudo do universo
-            </h3>
-            <p>
-              O projeto, desenvolvido por pesquisadores nacionais, promete
-              colocar o Brasil entre os protagonistas da astronomia mundial.
-            </p>
+            <div class="texto-sobreposto">
+              <h3>
+                Novo telescópio brasileiro pode revolucionar o estudo do
+                universo
+              </h3>
+              <p>
+                O projeto, desenvolvido por pesquisadores nacionais, promete
+                colocar o Brasil entre os protagonistas da astronomia mundial.
+              </p>
+            </div>
           </div>
-        </div>
 
-        <div class="container-inicio-imagem2">
-          <img
-            src="img/inicio/notebook.jpg"
-            alt="Notebook com pessoa programando"
-          />
-          <div class="texto-sobreposto">
-            <h3>
-              Jovens da periferia criam soluções digitais para problemas reais
-            </h3>
+          <div class="container-inicio-imagem2">
+            <img
+              src="img/inicio/notebook.jpg"
+              alt="Notebook com pessoa programando"
+            />
+            <div class="texto-sobreposto">
+              <h3>
+                Jovens da periferia criam soluções digitais para problemas reais
+              </h3>
+            </div>
           </div>
-        </div>
 
-        <div class="container-inicio-imagem3">
-          <img
-            src="img/inicio/mulher1.jpg"
-            alt="Mulher utilizando computador"
-          />
-          <div class="texto-sobreposto">
-            <h3>
-              Elas também programam: conheça histórias de mulheres na área de TI
-            </h3>
+          <div class="container-inicio-imagem3">
+            <img
+              src="img/inicio/mulher1.jpg"
+              alt="Mulher utilizando computador"
+            />
+            <div class="texto-sobreposto">
+              <h3>
+                Elas também programam: conheça histórias de mulheres na área de
+                TI
+              </h3>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- ===== Barra Lateral de buscar categorias ===== -->
-      <aside id="barraLateral1">
-        <input
-          type="text"
-          name="barraPesquisa"
-          id="barraPesquisa-aside"
-          placeholder="Buscar notícias..."
-        />
+        <!-- ===== Barra Lateral de buscar categorias ===== -->
+        <aside id="barraLateral1">
+          <div class="campoPesquisa campoPesquisaAside">
+            <input
+              type="text"
+              name="barraPesquisa"
+              id="barraPesquisa-aside"
+              placeholder="Buscar notícias..."
+              autocomplete="off"
+            />
+            <div class="resultadosBusca" id="resultadosBusca-aside"></div>
+          </div>
 
-        <h2>Categorias</h2>
-        <nav>
-          <a href="#ciencia">Ciência</a>
-          <a href="#tecnologia">Tecnologia</a>
-          <a href="#mulheresNaTecnologia">Mulheres na tecnologia</a>
-          <a href="#cultura">Cultura</a>
-          <a href="#diversidade">Diversidade</a>
-          <a href="#educacao">Educação</a>
-        </nav>
-      </aside>
+          <h2>Categorias</h2>
+          <nav>
+            <a href="#ciencia">Ciência</a>
+            <a href="#tecnologia">Tecnologia</a>
+            <a href="#mulheresNaTecnologia">Mulheres na tecnologia</a>
+            <a href="#cultura">Cultura</a>
+            <a href="#diversidade">Diversidade</a>
+            <a href="#educacao">Educação</a>
+          </nav>
+        </aside>
       </div>
 
       <!-- ===== Seção CIÊNCIA ===== -->
@@ -155,102 +168,102 @@
       </section>
 
       <!-- ===== Seção TECNOLOGIA ===== -->
-       <div class="secao-com-sidebar">
-      <section id="tecnologia">
-        <h2>Tecnologia</h2>
-        <div class="container-ciencia-imagem1">
-          <figure>
-            <img src="img/tecnologia/amd.webp" alt="CEO da empresa amd" />
-            <figcaption>
-              • AMD vale US$ 1 trilhão: A empresa atingiu a marca histórica
-              devido à alta demanda por chips de Inteligência Artificial.
-            </figcaption>
-          </figure>
-        </div>
-        <!-- ================================================================= -->
-        <div class="container-ciencia-imagem2">
-          <figure>
-            <img
-              src="img/tecnologia/setor-ia.webp"
-              alt="Rostos conhecidos no mundo das IAs"
-            />
-            <figcaption>
-              • Líderes pedem calma na IA: Chefes da OpenAI e Anthropic defendem
-              desacelerar o avanço para garantir sistemas seguros.
-            </figcaption>
-          </figure>
-        </div>
-        <!-- ================================================================= -->
-        <div class="container-ciencia-imagem3">
-          <figure>
-            <img
-              src="img/tecnologia/hyundai.webp"
-              alt="carros da marca hyundai"
-            />
-            <figcaption>
-              • Hyundai cria IA de trânsito: O sistema Atria treina carros
-              autônomos simulando sustos e imprevistos reais das ruas em 3D.
-            </figcaption>
-          </figure>
-        </div>
-        <!-- ================================================================= -->
-        <div class="container-ciencia-imagem4">
-          <figure>
-            <img
-              src="img/tecnologia/bancos-ia.webp"
-              alt="Imagem de um celular e um cartão, represetando compras online"
-            />
-            <figcaption>
-              • Alerta para golpes com robôs: Bancos alertam que assistentes de
-              compras por IA facilitam fraudes e têm falhas na proteção de
-              dados.
-            </figcaption>
-          </figure>
-        </div>
-        <!-- ================================================================= -->
-        <div class="container-ciencia-imagem5">
-          <figure>
-            <img
-              src="img/tecnologia/satelite-explosao.jpg"
-              alt="imagem de um satelite destruído"
-            />
-            <figcaption>
-              • Satélite dos EUA explode: Um satélite espião explodiu em órbita
-              e acendeu o alerta sobre o lixo espacial.
-            </figcaption>
-          </figure>
-        </div>
-        <!-- ================================================================= -->
-        <div class="container-ciencia-imagem6">
-          <figure>
-            <img
-              src="img/tecnologia/one-ui9.jpeg"
-              alt="imagem de um celular com a nova tecnologia One UI 9"
-            />
-            <figcaption>
-              • Novo sistema da Samsung: A linha Galaxy S26 começou a receber a
-              One UI 9 com ferramentas de resumo e tradução por IA.
-            </figcaption>
-          </figure>
-        </div>
-      </section>
+      <div class="secao-com-sidebar">
+        <section id="tecnologia">
+          <h2>Tecnologia</h2>
+          <div class="container-ciencia-imagem1">
+            <figure>
+              <img src="img/tecnologia/amd.webp" alt="CEO da empresa amd" />
+              <figcaption>
+                • AMD vale US$ 1 trilhão: A empresa atingiu a marca histórica
+                devido à alta demanda por chips de Inteligência Artificial.
+              </figcaption>
+            </figure>
+          </div>
+          <!-- ================================================================= -->
+          <div class="container-ciencia-imagem2">
+            <figure>
+              <img
+                src="img/tecnologia/setor-ia.webp"
+                alt="Rostos conhecidos no mundo das IAs"
+              />
+              <figcaption>
+                • Líderes pedem calma na IA: Chefes da OpenAI e Anthropic
+                defendem desacelerar o avanço para garantir sistemas seguros.
+              </figcaption>
+            </figure>
+          </div>
+          <!-- ================================================================= -->
+          <div class="container-ciencia-imagem3">
+            <figure>
+              <img
+                src="img/tecnologia/hyundai.webp"
+                alt="carros da marca hyundai"
+              />
+              <figcaption>
+                • Hyundai cria IA de trânsito: O sistema Atria treina carros
+                autônomos simulando sustos e imprevistos reais das ruas em 3D.
+              </figcaption>
+            </figure>
+          </div>
+          <!-- ================================================================= -->
+          <div class="container-ciencia-imagem4">
+            <figure>
+              <img
+                src="img/tecnologia/bancos-ia.webp"
+                alt="Imagem de um celular e um cartão, represetando compras online"
+              />
+              <figcaption>
+                • Alerta para golpes com robôs: Bancos alertam que assistentes
+                de compras por IA facilitam fraudes e têm falhas na proteção de
+                dados.
+              </figcaption>
+            </figure>
+          </div>
+          <!-- ================================================================= -->
+          <div class="container-ciencia-imagem5">
+            <figure>
+              <img
+                src="img/tecnologia/satelite-explosao.jpg"
+                alt="imagem de um satelite destruído"
+              />
+              <figcaption>
+                • Satélite dos EUA explode: Um satélite espião explodiu em
+                órbita e acendeu o alerta sobre o lixo espacial.
+              </figcaption>
+            </figure>
+          </div>
+          <!-- ================================================================= -->
+          <div class="container-ciencia-imagem6">
+            <figure>
+              <img
+                src="img/tecnologia/one-ui9.jpeg"
+                alt="imagem de um celular com a nova tecnologia One UI 9"
+              />
+              <figcaption>
+                • Novo sistema da Samsung: A linha Galaxy S26 começou a receber
+                a One UI 9 com ferramentas de resumo e tradução por IA.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
 
-      <!-- ===== Barra Lateral de mais lidas ATUALIZAR AO FINALIZAR TODAS NOTICIAS ===== -->
-       
-      <aside id="barraLateral2">
-        <h2>Mais lidas</h2>
-        <ol>
-          <li>
-            Novo telescópio brasileiro pode revolucionar o estudo do universo
-          </li>
-          <li>AMD vale US$ 1 trilhão</li>
-          <li>Novo sistema da Samsung: Galaxy S26 recebe One UI 9</li>
-          <li>Mulheres ocupam apenas 26% das vagas no setor de IA</li>
-          <li>
-            As matrículas no ensino médio técnico mais que dobraram no Brasil
-          </li>
-        </ol>
-      </aside>
+        <!-- ===== Barra Lateral de mais lidas ATUALIZAR AO FINALIZAR TODAS NOTICIAS ===== -->
+
+        <aside id="barraLateral2">
+          <h2>Mais lidas</h2>
+          <ol>
+            <li>
+              Novo telescópio brasileiro pode revolucionar o estudo do universo
+            </li>
+            <li>AMD vale US$ 1 trilhão</li>
+            <li>Novo sistema da Samsung: Galaxy S26 recebe One UI 9</li>
+            <li>Mulheres ocupam apenas 26% das vagas no setor de IA</li>
+            <li>
+              As matrículas no ensino médio técnico mais que dobraram no Brasil
+            </li>
+          </ol>
+        </aside>
       </div>
 
       <!-- ===== Seção MULHERES NA TECNOLOGIA ===== -->
@@ -570,5 +583,7 @@
         <p>&copy; 2026 &bull; Projeto Escolar Sem Fins Lucrativos</p>
       </div>
     </footer>
+
+    <script src="js/script.js"></script>
   </body>
 </html>
