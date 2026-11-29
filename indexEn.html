@@ -20,12 +20,16 @@
         <p>Science, technology, diversity and society in one place.</p>
       </div>
 
-      <input
-        type="text"
-        name="barraPesquisa"
-        id="barraPesquisa"
-        placeholder="Search news..."
-      />
+      <div class="campoPesquisa">
+        <input
+          type="text"
+          name="barraPesquisa"
+          id="barraPesquisa"
+          placeholder="Search news..."
+          autocomplete="off"
+        />
+        <div class="resultadosBusca" id="resultadosBusca"></div>
+      </div>
 
       <!-- ===== LANGUAGE BUTTON ===== -->
       <div class="seletorIdioma">
@@ -94,12 +98,16 @@
 
         <!-- ===== CATEGORIES SIDEBAR ===== -->
         <aside id="barraLateral1">
-          <input
-            type="text"
-            name="barraPesquisa"
-            id="barraPesquisa-aside"
-            placeholder="Search news..."
-          />
+          <div class="campoPesquisa campoPesquisaAside">
+            <input
+              type="text"
+              name="barraPesquisa"
+              id="barraPesquisa-aside"
+              placeholder="Search news..."
+              autocomplete="off"
+            />
+            <div class="resultadosBusca" id="resultadosBusca-aside"></div>
+          </div>
 
           <h2>Categories</h2>
 
@@ -579,5 +587,7 @@
         <p>&copy; 2026 &bull; Non-Profit School Project</p>
       </div>
     </footer>
+
+    <script src="js/script-en.js"></script>
   </body>
 </html>
